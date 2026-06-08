@@ -42,7 +42,6 @@ Qui sotto trovi una selezione dei software e modelli che ho sviluppato di recent
 ### 📫 Come trovarmi
 
 * **LinkedIn:** [linkedin.com/in/rosario-saggese-b53468236](https://www.linkedin.com/in/rosario-saggese-b53468236/)
-* **Email:** saggeserosario0607@gmail.com
 
 ---
 
